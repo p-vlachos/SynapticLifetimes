@@ -11,13 +11,13 @@
 # Submit from the folder where the job log should go, e.g.:
 #
 #   cd ~/submitted
-#   sbatch ~/projects/SynapticLifetimes/submit.slurm      (options of run.sh can be added, e.g. -n 4)
+#   sbatch /work/autolearn/vlachos/projects/SynapticLifetimes/submit.slurm      (options of run.sh can be added, e.g. -n 4)
 #
 # The job log shows the progress and errors; the results and the complete log (run.log)
 # are saved in completed/<timestamp>_<name>/ of the repository.
 
 # the repository (adapt if it is somewhere else)
-REPO=$HOME/projects/SynapticLifetimes
+REPO=/work/autolearn/vlachos/projects/SynapticLifetimes
 if [ ! -f "$REPO/network/run.sh" ]; then
     echo "error: repository not found at $REPO (see REPO in submit.slurm)"
     exit 1
